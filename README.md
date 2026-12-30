@@ -17,6 +17,10 @@ Pokémon Xenosaga Episode II is route stop 16 in Pokemon MuseAi Community by Git
 
 <p align="center">
   <img src="assets/cover.svg" alt="Pokémon Xenosaga Episode II cover: KOS-MOS gatling arm, planet curve." width="960">
+
+## Gallery
+
+![Pokémon Xenosaga Episode II gallery card](assets/gallery.svg)
 </p>
 
 Patch-only when available. Bring your own clean game copy. No ROM is hosted or included in this repository.
